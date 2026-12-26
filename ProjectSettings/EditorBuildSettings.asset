@@ -1,0 +1,14 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/RiseUp/_Scenes/LoadingPanel.unity
+    guid: d5de85efd3e978a40a86c34c2b2753f8
+  - enabled: 1
+    path: Assets/RiseUp/_Scenes/Main.unity
+    guid: 71335b2aa23895b40949b54007f07655
+  m_configObjects: {}
