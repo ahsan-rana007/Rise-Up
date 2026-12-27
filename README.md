@@ -1,5 +1,7 @@
 # Rise Up — Heart Balloon Game
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Rise-Up/)**
+
 A 2D arcade game built in Unity where a heart-shaped balloon rises continuously through a field of obstacles. Guide and protect the balloon as it climbs, dodging static, moving and rotating hazards to survive as long as possible.
 
 ## Gameplay / Features
